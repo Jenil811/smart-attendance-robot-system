@@ -1,0 +1,16 @@
+dataset/
+faces/
+images/
+*.jpg
+*.jpeg
+*.png
+*.pkl
+*.h5
+*.pb
+*.tflite
+venv/
+env/
+__pycache__/
+.env20180402-114759/
+*.ckpt*
+*.pb
